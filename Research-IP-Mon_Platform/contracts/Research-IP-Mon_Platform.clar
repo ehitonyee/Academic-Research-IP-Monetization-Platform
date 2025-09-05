@@ -300,7 +300,6 @@
         (ok true)
     )
 )
-
 ;; Deactivate IP (only creator can do this)
 (define-public (deactivate-ip (ip-id uint))
     (let
