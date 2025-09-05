@@ -395,7 +395,6 @@
     ;; with proper indexing mechanisms
     (ok "Search functionality requires off-chain indexing")
 )
-
 ;; Get platform statistics
 (define-read-only (get-platform-stats)
     {
