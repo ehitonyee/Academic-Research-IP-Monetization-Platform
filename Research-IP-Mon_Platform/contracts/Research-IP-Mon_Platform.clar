@@ -388,7 +388,6 @@
         true ;; If no profile exists, do nothing
     )
 )
-
 ;; Search and discovery functions
 (define-read-only (get-ip-by-creator (creator principal))
     ;; This would typically require an index in a real implementation
