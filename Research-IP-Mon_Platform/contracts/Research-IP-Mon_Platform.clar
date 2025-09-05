@@ -217,7 +217,6 @@
         (ok true)
     )
 )
-
 ;; Purchase license for research IP
 (define-public (purchase-license
     (ip-id uint)
