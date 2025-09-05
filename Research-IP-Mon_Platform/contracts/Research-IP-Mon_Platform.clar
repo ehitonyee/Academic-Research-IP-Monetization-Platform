@@ -90,7 +90,6 @@
         exclusive-licensed: bool
     }
 )
-
 ;; Royalty payments tracking
 (define-map royalty-payments
     { payment-id: uint }
