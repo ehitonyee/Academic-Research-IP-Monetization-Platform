@@ -75,7 +75,6 @@
         is-verified: bool
     }
 )
-
 ;; IP ownership tracking
 (define-map ip-ownership
     { ip-id: uint, owner: principal }
