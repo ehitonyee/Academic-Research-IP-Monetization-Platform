@@ -277,7 +277,6 @@
         (ok license-id)
     )
 )
-
 ;; Pay royalties for ongoing use
 (define-public (pay-royalty (license-id uint) (amount uint))
     (let
