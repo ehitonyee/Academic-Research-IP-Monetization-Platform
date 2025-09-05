@@ -62,7 +62,6 @@
         terms: (string-ascii 512)
     }
 )
-
 ;; User profiles for researchers and institutions
 (define-map user-profiles
     { user: principal }
