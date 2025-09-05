@@ -347,7 +347,6 @@
         (ok true)
     )
 )
-
 ;; Set platform fee (only contract owner)
 (define-public (set-platform-fee (new-fee uint))
     (begin
