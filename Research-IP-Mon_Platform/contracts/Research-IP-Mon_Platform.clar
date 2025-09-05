@@ -139,7 +139,6 @@
 )
 
 ;; Public functions
-
 ;; Register new research IP
 (define-public (register-ip 
     (title (string-ascii 256))
