@@ -332,7 +332,6 @@
         (ok true)
     )
 )
-
 ;; Verify user (only contract owner)
 (define-public (verify-user (user principal))
     (let
