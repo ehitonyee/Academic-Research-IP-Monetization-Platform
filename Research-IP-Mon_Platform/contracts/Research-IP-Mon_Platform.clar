@@ -195,7 +195,6 @@
         (ok ip-id)
     )
 )
-
 ;; Create user profile
 (define-public (create-profile
     (name (string-ascii 128))
